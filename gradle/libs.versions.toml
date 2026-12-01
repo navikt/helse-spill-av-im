@@ -7,11 +7,11 @@ sykepengerGradlePlugins = "20261129.0010"
 flyway-database-postgresql = { module = "org.flywaydb:flyway-database-postgresql", version.ref = "flyway" }
 hikaricp = "com.zaxxer:HikariCP:7.1.0"
 kotliquery = "com.github.seratch:kotliquery:1.9.1"
-postgresql = "org.postgresql:postgresql:42.7.14"
+postgresql = "org.postgresql:postgresql:42.7.15"
 rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
 
 # finn ny versjon her: https://github.com/navikt/inntektsmelding-kontrakt/packages/36094
-inntektsmeldingKontrakt = "no.nav.sykepenger.kontrakter:inntektsmelding-kontrakt:2026.04.15-10-22-eb2ae"
+inntektsmeldingKontrakt = "no.nav.sykepenger.kontrakter:inntektsmelding-kontrakt:2026.11.30-08-47-489ba"
 
 tbdLibs-rapidsAndRiversTest = { module = "com.github.navikt.tbd-libs:rapids-and-rivers-test", version.ref = "tbdLibs" }
 tbdLibs-postgresTestdatabaser = { module = "com.github.navikt.tbd-libs:postgres-testdatabaser", version.ref = "tbdLibs" }
